@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Tahfiz Cilik</string>
+    <string name="source_attribution">Sumber data: EQuran.id (Kementerian Agama RI)</string>
+    <string name="supported_by_caption">Aplikasi ini didukung oleh Al-Fatih Institute</string>
+</resources>

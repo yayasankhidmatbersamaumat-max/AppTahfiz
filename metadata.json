@@ -1,0 +1,6 @@
+{
+  "name": "Tahfiz Cilik",
+  "description": "Aplikasi hafalan Al-Qur'an Juz 30 untuk anak SD (6-12 tahun) dengan metode dengar dan tiru dari EQuran.id.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
